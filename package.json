@@ -1,0 +1,14 @@
+{
+  "name": "texas-dental-leads",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@trigger.dev/sdk": "4.9.10"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "trigger.dev": "4.9.10",
+    "typescript": "^5.9.3"
+  }
+}
